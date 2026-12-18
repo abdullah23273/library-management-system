@@ -1,0 +1,7 @@
+# BookID | Title | Author | ISBN | Status
+B001 | Clean Code | Robert C. Martin | 978-0132350884 | Available
+B002 | The Pragmatic Programmer | David Thomas, Andrew Hunt | 978-0135957059 | Available
+B003 | Designing Data-Intensive Applications | Martin Kleppmann | 978-1449373320 | Checked Out
+B004 | Pro Git | Scott Chacon, Ben Straub | 978-1484200773 | Available
+B005 | Introduction to Algorithms | Thomas H. Cormen | 978-0262046305 | Reserved
+B006 | Refactoring | Martin Fowler | 978-0134757599 | Available
