@@ -5,3 +5,5 @@ B003 | Designing Data-Intensive Applications | Martin Kleppmann | 978-1449373320
 B004 | Pro Git | Scott Chacon, Ben Straub | 978-1484200773 | Available
 B005 | Introduction to Algorithms | Thomas H. Cormen | 978-0262046305 | Reserved
 B006 | Refactoring | Martin Fowler | 978-0134757599 | Available
+B007 | System Design Interview | Alex Xu | 978-1736049112 | Available
+B008 | Domain-Driven Design | Eric Evans | 978-0321125217 | Available
