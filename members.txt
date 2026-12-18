@@ -1,0 +1,6 @@
+# MemberID | Full Name | Email | Membership Tier | Joined Date
+M001 | Ayesha Khan | ayesha.khan@example.org | Standard | 2025-02-14
+M002 | Bilal Ahmed | bilal.ahmed@example.org | Premium | 2025-05-03
+M003 | Sara Malik | sara.malik@example.org | Student | 2025-09-19
+M004 | Omar Farooq | omar.farooq@example.org | Standard | 2026-01-11
+M005 | Zainab Tariq | zainab.tariq@example.org | Premium | 2026-03-27
